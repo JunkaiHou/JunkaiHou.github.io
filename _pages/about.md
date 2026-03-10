@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-侯君恺，北京邮电大学未来学院2022级电子信息类（元班）本科生，**教育部全国大学生职业规划大赛北京邮电大学总决赛评审专家组成员，北京市自然科学基金本科生“启研”计划项目负责人，北京邮电大学2025年度“校园十大先锋人物”，北京市教育委员会、北京高校大学生就业创业指导中心特邀报告嘉宾。**教育部全国大学生职业规划大赛金奖暨北京赛区成长赛道总冠军、2023—2024年度国家奖学金、2024中国国际大学生创新大赛北京赛区一等奖（项目负责人），2024年1月随北京市卓越工程师教育培养计划高校联盟（BUAEEE）代表北京邮电大学赴法国巴黎交流访问，担任**北京化工大学、北京工业大学等京内十余所高校、企业的特邀报告嘉宾**。
+侯君恺，北京邮电大学未来学院2022级电子信息类（元班）本科生，**教育部全国大学生职业规划大赛北京邮电大学总决赛评审专家组成员，北京市教育委员会、北京高校大学生就业创业指导中心特邀报告嘉宾，北京考试报、北京教育融媒体中心特邀访谈嘉宾，北京市自然科学基金本科生“启研”计划项目负责人，北京邮电大学2025年度“校园十大先锋人物”。**获得教育部全国大学生职业规划大赛金奖暨北京赛区成长赛道总冠军、2023—2024年度国家奖学金、2024中国国际大学生创新大赛北京赛区一等奖（项目负责人），2024年1月随北京市卓越工程师教育培养计划高校联盟（BUAEEE）代表北京邮电大学赴法国巴黎交流访问，担任**北京化工大学、北京工业大学等京内十余所高校、企业的特邀报告嘉宾**。
 
-Junkai Hou, a 2022 undergraduate student majoring in Electronic Information at the Future College of Beijing University of Posts and Telecommunications, is a member of the expert review panel for the National College Students' Career Planning Competition Finals at Beijing University of Posts and Telecommunications, the project leader of the Beijing Natural Science Foundation Undergraduate "Qiyan" Program, and one of the "Top Ten Campus Pioneers" of Beijing University of Posts and Telecommunications in 2025. Special guest speaker invited by the Beijing Municipal Education Commission and the Beijing College Students' Employment and Entrepreneurship Guidance Center. Gold Award of the National College Students' Career Planning Competition of the Ministry of Education and the Champion of the Growth Track in Beijing Region, National Scholarship for 2023-2024, First Prize of the 2024 China International College Students' Innovation Competition in Beijing Region (Project Leader). In January 2024, he represented Beijing University of Posts and Telecommunications on an exchange visit to Paris, France, as part of the Beijing Outstanding Engineers Education and Training Program University Alliance (BUAEEE), and served as a special guest speaker at over ten universities and enterprises in Beijing, including Beijing University of Chemical Technology and Beijing University of Technology.
+Junkai Hou, an undergraduate student majoring in Electronic Information (Yuan Class) at the Future College of Beijing University of Posts and Telecommunications (BUPT), Class of 2022, is a member of the expert review panel for the BUPT finals of the National College Students Career Planning Competition of the Ministry of Education, an invited speaker for the Beijing Municipal Education Commission and the Beijing Higher Education Student Employment and Entrepreneurship Guidance Center, an invited interview guest for the Beijing Examination News and the Beijing Education Media Convergence Center, the project leader of the Beijing Natural Science Foundation Undergraduate "Qiyan" Program, and one of BUPT's "Top Ten Campus Pioneers" in 2025. He has won the Gold Award and the overall championship in the Beijing division's growth track of the National College Students Career Planning Competition of the Ministry of Education, the National Scholarship for 2023-2024, and the first prize in the Beijing division of the 2024 China International College Student Innovation Competition (project leader). In January 2024, he represented BUPT on a visit to Paris, France, as part of the Beijing Excellent Engineer Education and Training Program University Alliance (BUAEEE), and served as an invited speaker for more than ten universities and enterprises in Beijing, including Beijing University of Chemical Technology and Beijing University of Technology.
 
 
 
@@ -44,8 +44,8 @@ Junkai Hou, a 2022 undergraduate student majoring in Electronic Information at t
 # Research Field / 研究方向
 
 
-1. 计算机视觉，参考多目标跟踪，图像美学评估  CV (Computer Vision)，RMOT (Referring Multi-Object Tracking), IAA(Image Aesthetic Assessment)
-2. 雷达技术，杂波抑制，室内人体目标检测  Radar Technologies, Radar Clutter Suppression, Indoor Human Target Detection
+1. 计算机视觉，参考多目标跟踪，图像美学评估  CV (Computer Vision)，RMOT (Referring Multi-Object Tracking), IAA (Image Aesthetic Assessment)
+2. 雷达技术，杂波抑制，室内人体目标检测，频率分集阵列  Radar Technologies, Radar Clutter Suppression, Indoor Human Target Detection, Frequency Diversity Array
 
 ---
 
