@@ -51,8 +51,6 @@ Junkai Hou, a 2022 undergraduate student majoring in Electronic Information at t
 ## Project Leader / 项目负责人
 
 *Mimicking Bats’ Echolocation: A Biomimetic Approach for Indoor Human Target Detection* , **Junkai Hou**, Chunpeng Lu, Hanbin Guo, Yuan He* , **Accepted by IET Interntional Radar Conference 2025**  
-[Paper](https://JunkaiHou.github.io/files/Paper_Junkai_Hou.pdf)  
-[Project](https://github.com/JunkaiHou/RadarClutterSuppression)
 
 **Wall-penetrating Radar Clutter Suppression Method Based on Spatial Frequency Diversity / 基于空间频率分集的穿墙雷达杂波抑制方法**
 
