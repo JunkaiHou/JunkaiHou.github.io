@@ -6,9 +6,7 @@ redirect_from: [/about/, /about.html]
 ---
 <section lang="zh-CN">
 <h2>个人简介</h2>
-<p>我于 2022 年进入北京邮电大学未来学院电子信息类（元班）学习。我的研究涉及计算机视觉和雷达技术，关注多目标跟踪、图像美学评估和室内人体检测。</p>
-<p>我是北京市自然科学基金本科生“启研”计划项目负责人、北京邮电大学 2025 年度“校园十大先锋人物”，曾担任全国大学生职业规划大赛北京邮电大学总决赛评审专家组成员。</p>
-<p>我曾受教育部新闻办、北京教育融媒体中心邀请接受访谈，并应北京市教育委员会、北京高校大学生就业创业指导中心邀请作报告。2024 年 1 月，我随北京市卓越工程师教育培养计划高校联盟代表学校赴法国巴黎交流。</p>
+<p>侯君恺，北京邮电大学未来学院2022级电子信息类（元班）本科生，<strong>教育部全国大学生职业规划大赛北京邮电大学总决赛评审专家组成员，教育部新闻办、北京教育融媒体中心特邀访谈嘉宾，北京市教育委员会、北京高校大学生就业创业指导中心特邀报告嘉宾，北京市自然科学基金本科生“启研”计划项目负责人，北京邮电大学2025年度“校园十大先锋人物”。</strong>获得全国大学生职业规划大赛金奖暨北京赛区成长赛道总冠军、2023—2024年度国家奖学金、2024中国国际大学生创新大赛北京赛区一等奖（项目负责人），2024年1月随北京市卓越工程师教育培养计划高校联盟（BUAEEE）代表北京邮电大学赴法国巴黎交流访问。</p>
 <h2>教育背景</h2>
 <ul><li>2026 至今 · 北京邮电大学人工智能学院，博士研究生 · <a href="https://mcprl.com/">实验室</a></li>
 <li>2022–2026 · 北京邮电大学未来学院，本科</li>
@@ -25,10 +23,8 @@ redirect_from: [/about/, /about.html]
 <p>相关论文 · <a href="https://digital-library.theiet.org/doi/abs/10.1049/icp.2026.1497">模拟蝙蝠回声定位：室内人体目标检测的仿生方法</a>（2025 年国际雷达会议录用）</p>
 </section>
 <section lang="en">
-<h2>About me</h2>
-<p>I joined the Electronic Information program at the Future College of Beijing University of Posts and Telecommunications (BUPT) in 2022. My research spans computer vision and radar, with a focus on referring multi-object tracking, image aesthetic assessment and indoor human detection.</p>
-<p>I led an undergraduate project in the Beijing Natural Science Foundation’s “Start Research” program. BUPT named me one of its Top Ten Campus Pioneers in 2025. I also served on the judging panel for the BUPT finals of the National College Students’ Career Planning Competition.</p>
-<p>The Ministry of Education’s Information Office and the Beijing Education Media Convergence Center invited me for interviews. I gave invited talks for the Beijing Municipal Education Commission and the Beijing College Students’ Employment and Entrepreneurship Guidance Center. In January 2024, I represented BUPT on a BUAEEE exchange visit to Paris, France.</p>
+<h2>Brief Introduction</h2>
+<p>Junkai Hou, a 2022 undergraduate student majoring in Electronic Information at the Future College of Beijing University of Posts and Telecommunications, is a member of the expert review panel for the National College Students' Career Planning Competition Finals at Beijing University of Posts and Telecommunications. He is also a specially invited interview guest by the Information Office of the Ministry of Education and the Beijing Education Media Convergence Center, as well as a specially invited report guest by the Beijing Municipal Education Commission and the Beijing College Students' Employment and Entrepreneurship Guidance Center. Project leader of the "Start Research" Program for Undergraduate students of the Beijing Natural Science Foundation, and one of the "Top Ten Campus Pioneers" of Beijing University of Posts and Telecommunications in 2025. Won the Gold Award of the National College Students' Career Planning Competition and the Championship of the Growth Track in the Beijing Region, the National Scholarship for the 2023-2024 academic year, and the First Prize of the 2024 China International College Students' Innovation Competition in the Beijing region (Project Leader) In January 2024, I represented Beijing University of Posts and Telecommunications on an exchange visit to Paris, France, as part of the Beijing Outstanding Engineers Education and Training Program University Alliance (BUAEEE).</p>
 <h2>Education</h2>
 <ul><li>2026–present · PhD student, School of Artificial Intelligence, BUPT · <a href="https://mcprl.com/">Lab</a></li>
 <li>2022–2026 · Undergraduate, Future College, BUPT</li>
