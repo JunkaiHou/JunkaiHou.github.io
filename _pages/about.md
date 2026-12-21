@@ -12,7 +12,11 @@ redirect_from: [/about/, /about.html]
 <li>2022–2026 · 北京邮电大学未来学院，本科</li>
 <li><a href="https://baike.baidu.com/item/%E5%93%88%E5%B0%94%E6%BB%A8%E5%BE%B7%E5%BC%BA%E5%AD%A6%E6%A0%A1/112215">哈尔滨德强高中</a> · 团委副书记</li></ul>
 <h2>荣誉与奖励</h2>
-<ul><li>全国大学生职业规划大赛金奖、北京赛区成长赛道总冠军</li><li>2023–2024 学年国家奖学金</li><li>2024 中国国际大学生创新大赛北京赛区一等奖（项目负责人）</li></ul>
+<ul>
+<li><strong>教育部全国大学生职业规划大赛北京邮电大学总决赛评审专家组成员</strong></li>
+<li><strong>教育部新闻办、北京教育融媒体中心特邀访谈嘉宾</strong></li>
+<li><strong>北京市教育委员会、北京高校大学生就业创业指导中心特邀报告嘉宾</strong></li>
+<li>全国大学生职业规划大赛金奖、北京赛区成长赛道总冠军</li><li>2023–2024 学年国家奖学金</li><li>2024 中国国际大学生创新大赛北京赛区一等奖（项目负责人）</li></ul>
 <h2>研究方向</h2>
 <p><strong>计算机视觉</strong> · 参考多目标跟踪、图像美学评估</p>
 <p><strong>雷达技术</strong> · 杂波抑制、室内人体目标检测、频率分集阵列</p>
@@ -30,7 +34,11 @@ redirect_from: [/about/, /about.html]
 <li>2022–2026 · Undergraduate, Future College, BUPT</li>
 <li><a href="https://baike.baidu.com/item/%E5%93%88%E5%B0%94%E6%BB%A8%E5%BE%B7%E5%BC%BA%E5%AD%A6%E6%A0%A1/112215">Harbin Deqiang Senior High School</a> · Deputy Secretary, Youth League Committee</li></ul>
 <h2>Honors and awards</h2>
-<ul><li>Gold Medal, National College Students’ Career Planning Competition, and Beijing Growth Track Champion</li><li>National Scholarship, 2023–2024</li><li>First Prize, Beijing regional round of the 2024 China International College Students’ Innovation Competition (project lead)</li></ul>
+<ul>
+<li><strong>Member of the judging panel for the BUPT finals of the Ministry of Education’s National College Students’ Career Planning Competition</strong></li>
+<li><strong>Invited interview guest of the Ministry of Education’s Information Office and the Beijing Education Media Convergence Center</strong></li>
+<li><strong>Invited speaker for the Beijing Municipal Education Commission and the Beijing College Students’ Employment and Entrepreneurship Guidance Center</strong></li>
+<li>Gold Medal, National College Students’ Career Planning Competition, and Beijing Growth Track Champion</li><li>National Scholarship, 2023–2024</li><li>First Prize, Beijing regional round of the 2024 China International College Students’ Innovation Competition (project lead)</li></ul>
 <h2>Research interests</h2>
 <p><strong>Computer vision</strong> · Referring multi-object tracking and image aesthetic assessment</p>
 <p><strong>Radar</strong> · Clutter suppression, indoor human detection and frequency diverse arrays</p>
