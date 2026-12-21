@@ -1,36 +1,20 @@
 ---
-layout: archive
-title: "Publications"
+layout: profile
+title: Publications
 permalink: /publications/
-author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+<h2><span lang="zh-CN">学术论文</span><span lang="en">Publications</span></h2>
+{% for item in site.publications reversed %}
+{% if item.category %}
+<article>
+<b>{% if item.category == "preprints" %}<span lang="zh-CN">预印本</span><span lang="en">Preprint</span>{% else %}<span lang="zh-CN">会议论文</span><span lang="en">Conference paper</span>{% endif %}</b> <time>{{ item.date | date: "%Y-%m-%d" }}</time>
+<h3><a href="{{ item.paperurl }}"><span lang="zh-CN">{{ item.title_zh | default: item.title | escape }}</span><span lang="en">{{ item.title | escape }}</span></a></h3>
+<div>{{ item.excerpt }}</div>
+<p>{% if item.project %}<span lang="zh-CN">2025 年国际雷达会议</span><span lang="en">{{ item.venue }} 2025</span>{% else %}{{ item.venue }}{% endif %}</p>
+<a href="{{ item.paperurl }}"><span lang="zh-CN">论文详情</span><span lang="en">Paper</span> ↗</a>
+{% if item.pdf %} · <a href="{{ item.pdf }}">PDF ↗</a>{% endif %}
+{% if item.project %} · <a href="{{ item.project }}"><span lang="zh-CN">项目代码</span><span lang="en">Code</span> ↗</a>{% endif %}
+{% if item.citation %}<details><summary><span lang="zh-CN">引用格式</span><span lang="en">Citation</span></summary>{{ item.citation }}</details>{% endif %}
+</article>
 {% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+{% endfor %}
