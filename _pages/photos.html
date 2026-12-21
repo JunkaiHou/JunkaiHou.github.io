@@ -1,0 +1,56 @@
+---
+layout: profile
+title: Photo gallery
+permalink: /photos/
+---
+<h2 id="photos"><span lang="zh-CN">个人照片</span><span lang="en">Photo gallery</span></h2>
+<div class="gallery">
+<a href="/images/gallery/large-5.webp"><img loading="lazy" src="/images/gallery/thumb-5.webp" alt="报告厅演讲" data-zh="报告厅演讲" data-en="Giving a talk in a lecture hall"></a>
+<a href="/images/gallery/large-3.webp"><img loading="lazy" src="/images/gallery/thumb-3.webp" alt="大学生创新创业大赛现场" data-zh="大学生创新创业大赛现场" data-en="Student innovation and entrepreneurship competition"></a>
+<a href="/images/gallery/large-6.webp"><img loading="lazy" src="/images/gallery/thumb-6.webp" alt="会议发言" data-zh="会议发言" data-en="Speaking at a meeting"></a>
+<a href="/images/gallery/large-4.webp"><img loading="lazy" src="/images/gallery/thumb-4.webp" alt="校园红毯活动" data-zh="校园红毯活动" data-en="Red carpet on campus"></a>
+<a href="/images/gallery/large-8.webp"><img loading="lazy" src="/images/gallery/thumb-8.webp" alt="颁奖现场" data-zh="颁奖现场" data-en="Award presentation"></a>
+<a href="/images/gallery/large-7.webp"><img loading="lazy" src="/images/gallery/thumb-7.webp" alt="会场观众席" data-zh="会场观众席" data-en="Seated in the audience"></a>
+<a href="/images/gallery/large-2.webp"><img loading="lazy" src="/images/gallery/thumb-2.webp" alt="埃菲尔铁塔前的剪影" data-zh="埃菲尔铁塔前的剪影" data-en="Silhouette facing the Eiffel Tower"></a>
+<a href="/images/gallery/large-1.webp"><img loading="lazy" src="/images/gallery/thumb-1.webp" alt="巴黎埃菲尔铁塔" data-zh="巴黎埃菲尔铁塔" data-en="The Eiffel Tower in Paris"></a>
+</div>
+<dialog id="viewer" aria-labelledby="photos">
+<img alt="">
+<div><button type="button">‹</button><output aria-live="polite"></output><button type="button">›</button><button type="button">×</button></div>
+</dialog>
+<script>
+const viewer=document.querySelector('#viewer')
+const photos=Array.from(document.querySelectorAll('.gallery a'))
+const controls=viewer.querySelectorAll('button')
+let current=0
+function showPhoto(index){
+ current=(index+photos.length)%photos.length
+ const link=photos[current]
+ const photo=viewer.querySelector('img')
+ photo.src=link.href
+ photo.alt=link.firstElementChild.alt
+ viewer.querySelector('output').textContent=(current+1)+' / '+photos.length
+ if(!viewer.open) viewer.showModal()
+}
+photos.forEach((link,i)=>link.onclick=event=>{
+ if(event.ctrlKey||event.metaKey||!viewer.showModal)return
+ event.preventDefault()
+ showPhoto(i)
+})
+controls[0].onclick=()=>showPhoto(current-1)
+controls[1].onclick=()=>showPhoto(current+1)
+controls[2].onclick=()=>viewer.close()
+viewer.onkeydown=event=>{
+ if(event.key==='ArrowLeft')showPhoto(current-1)
+ if(event.key==='ArrowRight')showPhoto(current+1)
+}
+viewer.onclick=event=>{if(event.target===viewer)viewer.close()}
+function localizeGallery(en){
+ photos.forEach(link=>{
+  const img=link.firstElementChild
+  img.alt=en?img.dataset.en:img.dataset.zh
+ })
+ const labels=en?['Previous photo','Next photo','Close']:['上一张','下一张','关闭']
+ controls.forEach((button,i)=>button.setAttribute('aria-label',labels[i]))
+}
+</script>
